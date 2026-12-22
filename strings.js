@@ -25,6 +25,8 @@ console.log(name.toLowerCase());
 
 console.log(name.toUpperCase());
 
+const tagline = "hello developers in the developers field"
+
 const firstOccurrence = tagline.indexOf("developers");
 const secondOccurrence = tagline.indexOf("developers", firstOccurrence + 1);
 
@@ -38,5 +40,18 @@ if (browserType.startsWith("zilla")) {
 } else {
   console.log("It DOESN'T start with zilla!");
 }
+
+const game = new String('kanishk');
+const newString = game.substring(0,4);
+console.log(newString);
+
+const another = game.slice(0, 2);
+console.log(another);
+
+const Email = "  hello@gmail.com    ";
+console.log( Email );
+console.log(Email.trim());
+
+console.log(tagline.split("-"));
 
 
