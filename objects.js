@@ -89,6 +89,7 @@ console.log(regular.newpass.old_password);
 
  console.log(users[1].id);
 
- 
+ console.log(Object.keys(regular));
+ console.log(Object.entries(regular));
 
 
