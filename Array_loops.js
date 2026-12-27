@@ -34,4 +34,15 @@ for(const [key , value] of map){
     console.log(` ${key} = ${value}`);
 }
 
+//For each loops
+
+const coding = [ "cpp" , "javascript" , "ruby" , "swift"];
+
+// coding.forEach(function(val){
+//     console.log(val);
+// })
+
+coding.forEach(function(val , index , coding){
+    console.log(val , index , coding);
+})
 
