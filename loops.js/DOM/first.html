@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Title Page</title>
+
+    <style> 
+        *{
+            background-color :black ;
+            color : white;
+        }
+    </style>
+
+</head>
+<body>
+<div> New Division</div>
+    <h1 id ="new id" class = "xyz"> <span style = "display: none;"> new span</span>DOM Explanation </h1> 
+    <p> 
+        hello webpages
+    </p>
+     
+    <ul>
+        <li> one </li>
+        <li> two </li>
+        <li> three </li>
+        <li> four </li>
+        <li>five </li>
+    </ul>
+       
+</body>
+</html>
+
+// functions we can used in console FOR DOM 
+// Select by ID
+const heading = document.getElementById("title");
+
+// Select by class
+const boxes = document.getElementsByClassName("box");
+
+// Select by tag
+const paragraphs = document.getElementsByTagName("p");
+
+// Select first matching element
+const firstBox = document.querySelector(".box");
+
+// Select all matching elements
+const allBoxes = document.querySelectorAll(".box");
